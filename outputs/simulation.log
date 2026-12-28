@@ -1,0 +1,168 @@
+# QuestaSim-64 vmap 10.7c Lib Mapping Utility 2018.08 Aug 18 2018
+# vmap work work 
+# Modifying modelsim.ini
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 20:30:33 on Dec 28,2026
+# vlog -reportprogress 300 -sv ./rtl/sync_fifo.sv 
+# -- Compiling module sync_fifo
+# 
+# Top level modules:
+# 	sync_fifo
+# End time: 20:30:33 on Dec 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 20:30:33 on Dec 28,2026
+# vlog -reportprogress 300 -sv ./testbench/fifo_interface.sv 
+# -- Compiling interface fifo_interface
+# 
+# Top level modules:
+# 	--none--
+# End time: 20:30:33 on Dec 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 20:30:33 on Dec 28,2026
+# vlog -reportprogress 300 -sv ./testbench/fifo_pkg.sv 
+# -- Compiling package fifo_pkg
+# 
+# Top level modules:
+# 	--none--
+# End time: 20:30:33 on Dec 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 20:30:33 on Dec 28,2026
+# vlog -reportprogress 300 -sv ./testbench/testbench.sv 
+# -- Compiling package testbench_sv_unit
+# -- Importing package fifo_pkg
+# -- Compiling module testbench
+# 
+# Top level modules:
+# 	testbench
+# End time: 20:30:33 on Dec 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim work.testbench 
+# Start time: 20:30:33 on Dec 28,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading work.fifo_interface(fast)
+# Loading work.fifo_pkg(fast)
+# Loading work.testbench_sv_unit(fast)
+# Loading work.testbench(fast)
+# [5000] rst=1 | wr_en=0 | rd_en=0 | din=0 | exp_dout=0 | dout=0 | empty=1 | full=0
+# [15000] rst=0 | wr_en=0 | rd_en=0 | din=41 | exp_dout=0 | dout=0 | empty=1 | full=0
+# [25000] rst=0 | wr_en=0 | rd_en=0 | din=f9 | exp_dout=0 | dout=0 | empty=1 | full=0
+# [35000] rst=0 | wr_en=0 | rd_en=1 | din=1 | exp_dout=0 | dout=0 | empty=1 | full=0
+# [45000] rst=0 | wr_en=0 | rd_en=1 | din=94 | exp_dout=0 | dout=0 | empty=1 | full=0
+# [55000] rst=0 | wr_en=1 | rd_en=0 | din=ba | exp_dout=0 | dout=0 | empty=0 | full=0
+# [65000] rst=0 | wr_en=0 | rd_en=0 | din=35 | exp_dout=0 | dout=0 | empty=0 | full=0
+# [75000] rst=0 | wr_en=1 | rd_en=1 | din=48 | exp_dout=ba | dout=ba | empty=0 | full=0
+# [85000] rst=0 | wr_en=1 | rd_en=0 | din=e8 | exp_dout=ba | dout=ba | empty=0 | full=0
+# [95000] rst=0 | wr_en=1 | rd_en=1 | din=90 | exp_dout=48 | dout=48 | empty=0 | full=0
+# [105000] rst=1 | wr_en=0 | rd_en=0 | din=66 | exp_dout=0 | dout=0 | empty=1 | full=0
+# [115000] rst=0 | wr_en=1 | rd_en=0 | din=a5 | exp_dout=0 | dout=0 | empty=0 | full=0
+# [125000] rst=0 | wr_en=0 | rd_en=1 | din=65 | exp_dout=a5 | dout=a5 | empty=1 | full=0
+# [135000] rst=0 | wr_en=1 | rd_en=1 | din=64 | exp_dout=a5 | dout=a5 | empty=0 | full=0
+# [145000] rst=0 | wr_en=1 | rd_en=0 | din=20 | exp_dout=a5 | dout=a5 | empty=0 | full=0
+# [155000] rst=0 | wr_en=1 | rd_en=0 | din=95 | exp_dout=a5 | dout=a5 | empty=0 | full=0
+# [165000] rst=0 | wr_en=1 | rd_en=1 | din=23 | exp_dout=64 | dout=64 | empty=0 | full=0
+# [175000] rst=0 | wr_en=1 | rd_en=0 | din=4b | exp_dout=64 | dout=64 | empty=0 | full=0
+# [185000] rst=0 | wr_en=0 | rd_en=0 | din=7 | exp_dout=64 | dout=64 | empty=0 | full=0
+# [195000] rst=0 | wr_en=1 | rd_en=1 | din=c1 | exp_dout=20 | dout=20 | empty=0 | full=0
+# [205000] rst=1 | wr_en=0 | rd_en=0 | din=66 | exp_dout=0 | dout=0 | empty=1 | full=0
+# [215000] rst=0 | wr_en=0 | rd_en=1 | din=fb | exp_dout=0 | dout=0 | empty=1 | full=0
+# [225000] rst=0 | wr_en=0 | rd_en=1 | din=47 | exp_dout=0 | dout=0 | empty=1 | full=0
+# [235000] rst=0 | wr_en=1 | rd_en=0 | din=78 | exp_dout=0 | dout=0 | empty=0 | full=0
+# [245000] rst=0 | wr_en=1 | rd_en=1 | din=f4 | exp_dout=78 | dout=78 | empty=0 | full=0
+# [255000] rst=0 | wr_en=1 | rd_en=0 | din=d7 | exp_dout=78 | dout=78 | empty=0 | full=0
+# [265000] rst=0 | wr_en=0 | rd_en=0 | din=a9 | exp_dout=78 | dout=78 | empty=0 | full=0
+# [275000] rst=0 | wr_en=1 | rd_en=1 | din=ad | exp_dout=f4 | dout=f4 | empty=0 | full=0
+# [285000] rst=0 | wr_en=1 | rd_en=1 | din=a2 | exp_dout=d7 | dout=d7 | empty=0 | full=0
+# [295000] rst=0 | wr_en=1 | rd_en=0 | din=3 | exp_dout=d7 | dout=d7 | empty=0 | full=0
+# [305000] rst=0 | wr_en=0 | rd_en=0 | din=32 | exp_dout=d7 | dout=d7 | empty=0 | full=0
+# [315000] rst=0 | wr_en=1 | rd_en=0 | din=55 | exp_dout=d7 | dout=d7 | empty=0 | full=0
+# [325000] rst=0 | wr_en=0 | rd_en=1 | din=c | exp_dout=ad | dout=ad | empty=0 | full=0
+# [335000] rst=0 | wr_en=1 | rd_en=0 | din=44 | exp_dout=ad | dout=ad | empty=0 | full=0
+# [345000] rst=0 | wr_en=0 | rd_en=0 | din=d1 | exp_dout=ad | dout=ad | empty=0 | full=0
+# [355000] rst=0 | wr_en=1 | rd_en=0 | din=83 | exp_dout=ad | dout=ad | empty=0 | full=0
+# [365000] rst=0 | wr_en=1 | rd_en=0 | din=85 | exp_dout=ad | dout=ad | empty=0 | full=0
+# [375000] rst=0 | wr_en=1 | rd_en=0 | din=58 | exp_dout=ad | dout=ad | empty=0 | full=0
+# [385000] rst=0 | wr_en=0 | rd_en=1 | din=36 | exp_dout=a2 | dout=a2 | empty=0 | full=0
+# [395000] rst=0 | wr_en=1 | rd_en=1 | din=e2 | exp_dout=3 | dout=3 | empty=0 | full=0
+# [405000] rst=0 | wr_en=0 | rd_en=0 | din=d9 | exp_dout=3 | dout=3 | empty=0 | full=0
+# [415000] rst=0 | wr_en=0 | rd_en=1 | din=8 | exp_dout=55 | dout=55 | empty=0 | full=0
+# [425000] rst=0 | wr_en=1 | rd_en=1 | din=72 | exp_dout=44 | dout=44 | empty=0 | full=0
+# [435000] rst=0 | wr_en=0 | rd_en=1 | din=c9 | exp_dout=83 | dout=83 | empty=0 | full=0
+# [445000] rst=0 | wr_en=1 | rd_en=0 | din=a1 | exp_dout=83 | dout=83 | empty=0 | full=0
+# [455000] rst=0 | wr_en=0 | rd_en=0 | din=70 | exp_dout=83 | dout=83 | empty=0 | full=0
+# [465000] rst=0 | wr_en=0 | rd_en=1 | din=b7 | exp_dout=85 | dout=85 | empty=0 | full=0
+# [475000] rst=0 | wr_en=0 | rd_en=1 | din=e2 | exp_dout=58 | dout=58 | empty=0 | full=0
+# [485000] rst=0 | wr_en=1 | rd_en=0 | din=38 | exp_dout=58 | dout=58 | empty=0 | full=0
+# [495000] rst=0 | wr_en=1 | rd_en=1 | din=d7 | exp_dout=e2 | dout=e2 | empty=0 | full=0
+# [505000] rst=0 | wr_en=0 | rd_en=0 | din=17 | exp_dout=e2 | dout=e2 | empty=0 | full=0
+# [515000] rst=0 | wr_en=1 | rd_en=0 | din=c | exp_dout=e2 | dout=e2 | empty=0 | full=0
+# [525000] rst=0 | wr_en=0 | rd_en=1 | din=4 | exp_dout=72 | dout=72 | empty=0 | full=0
+# [535000] rst=0 | wr_en=0 | rd_en=1 | din=b3 | exp_dout=a1 | dout=a1 | empty=0 | full=0
+# [545000] rst=0 | wr_en=1 | rd_en=1 | din=74 | exp_dout=38 | dout=38 | empty=0 | full=0
+# [555000] rst=0 | wr_en=0 | rd_en=1 | din=5b | exp_dout=d7 | dout=d7 | empty=0 | full=0
+# [565000] rst=0 | wr_en=1 | rd_en=0 | din=e0 | exp_dout=d7 | dout=d7 | empty=0 | full=0
+# [575000] rst=0 | wr_en=0 | rd_en=1 | din=ce | exp_dout=c | dout=c | empty=0 | full=0
+# [585000] rst=0 | wr_en=1 | rd_en=1 | din=83 | exp_dout=74 | dout=74 | empty=0 | full=0
+# [595000] rst=0 | wr_en=0 | rd_en=1 | din=1a | exp_dout=e0 | dout=e0 | empty=0 | full=0
+# [605000] rst=0 | wr_en=1 | rd_en=0 | din=a9 | exp_dout=e0 | dout=e0 | empty=0 | full=0
+# [615000] rst=0 | wr_en=1 | rd_en=0 | din=1b | exp_dout=e0 | dout=e0 | empty=0 | full=0
+# [625000] rst=0 | wr_en=1 | rd_en=0 | din=86 | exp_dout=e0 | dout=e0 | empty=0 | full=0
+# [635000] rst=0 | wr_en=1 | rd_en=1 | din=dd | exp_dout=83 | dout=83 | empty=0 | full=0
+# [645000] rst=0 | wr_en=0 | rd_en=1 | din=b | exp_dout=a9 | dout=a9 | empty=0 | full=0
+# [655000] rst=0 | wr_en=1 | rd_en=0 | din=37 | exp_dout=a9 | dout=a9 | empty=0 | full=0
+# [665000] rst=0 | wr_en=1 | rd_en=0 | din=fc | exp_dout=a9 | dout=a9 | empty=0 | full=0
+# [675000] rst=0 | wr_en=1 | rd_en=1 | din=73 | exp_dout=1b | dout=1b | empty=0 | full=0
+# [685000] rst=0 | wr_en=1 | rd_en=0 | din=7c | exp_dout=1b | dout=1b | empty=0 | full=0
+# [695000] rst=0 | wr_en=1 | rd_en=1 | din=d5 | exp_dout=86 | dout=86 | empty=0 | full=0
+# [705000] rst=0 | wr_en=0 | rd_en=0 | din=43 | exp_dout=86 | dout=86 | empty=0 | full=0
+# [715000] rst=0 | wr_en=1 | rd_en=0 | din=6 | exp_dout=86 | dout=86 | empty=0 | full=0
+# [725000] rst=0 | wr_en=0 | rd_en=1 | din=eb | exp_dout=dd | dout=dd | empty=0 | full=0
+# [735000] rst=0 | wr_en=1 | rd_en=0 | din=37 | exp_dout=dd | dout=dd | empty=0 | full=0
+# [745000] rst=0 | wr_en=1 | rd_en=0 | din=b1 | exp_dout=dd | dout=dd | empty=0 | full=0
+# [755000] rst=0 | wr_en=1 | rd_en=0 | din=6a | exp_dout=dd | dout=dd | empty=0 | full=0
+# [765000] rst=0 | wr_en=0 | rd_en=0 | din=32 | exp_dout=dd | dout=dd | empty=0 | full=0
+# [775000] rst=0 | wr_en=1 | rd_en=1 | din=7f | exp_dout=37 | dout=37 | empty=0 | full=0
+# [785000] rst=0 | wr_en=1 | rd_en=1 | din=b5 | exp_dout=fc | dout=fc | empty=0 | full=0
+# [795000] rst=0 | wr_en=1 | rd_en=1 | din=32 | exp_dout=73 | dout=73 | empty=0 | full=0
+# [805000] rst=0 | wr_en=1 | rd_en=0 | din=a4 | exp_dout=73 | dout=73 | empty=0 | full=0
+# [815000] rst=0 | wr_en=1 | rd_en=0 | din=3d | exp_dout=73 | dout=73 | empty=0 | full=0
+# [825000] rst=0 | wr_en=1 | rd_en=1 | din=40 | exp_dout=7c | dout=7c | empty=0 | full=0
+# [835000] rst=0 | wr_en=0 | rd_en=1 | din=27 | exp_dout=d5 | dout=d5 | empty=0 | full=0
+# [845000] rst=0 | wr_en=0 | rd_en=1 | din=9 | exp_dout=6 | dout=6 | empty=0 | full=0
+# [855000] rst=0 | wr_en=1 | rd_en=1 | din=eb | exp_dout=37 | dout=37 | empty=0 | full=0
+# [865000] rst=0 | wr_en=0 | rd_en=0 | din=dc | exp_dout=37 | dout=37 | empty=0 | full=0
+# [875000] rst=0 | wr_en=0 | rd_en=0 | din=3a | exp_dout=37 | dout=37 | empty=0 | full=0
+# [885000] rst=0 | wr_en=0 | rd_en=0 | din=dc | exp_dout=37 | dout=37 | empty=0 | full=0
+# [895000] rst=0 | wr_en=1 | rd_en=0 | din=e9 | exp_dout=37 | dout=37 | empty=0 | full=0
+# [905000] rst=0 | wr_en=1 | rd_en=0 | din=cd | exp_dout=37 | dout=37 | empty=0 | full=0
+# [915000] rst=0 | wr_en=1 | rd_en=1 | din=d1 | exp_dout=b1 | dout=b1 | empty=0 | full=0
+# [925000] rst=0 | wr_en=1 | rd_en=0 | din=c0 | exp_dout=b1 | dout=b1 | empty=0 | full=0
+# [935000] rst=0 | wr_en=0 | rd_en=0 | din=85 | exp_dout=b1 | dout=b1 | empty=0 | full=0
+# [945000] rst=0 | wr_en=1 | rd_en=0 | din=9c | exp_dout=b1 | dout=b1 | empty=0 | full=0
+# [955000] rst=0 | wr_en=1 | rd_en=1 | din=3f | exp_dout=6a | dout=6a | empty=0 | full=0
+# [965000] rst=0 | wr_en=0 | rd_en=1 | din=8c | exp_dout=7f | dout=7f | empty=0 | full=0
+# [975000] rst=0 | wr_en=1 | rd_en=0 | din=dc | exp_dout=7f | dout=7f | empty=0 | full=0
+# [985000] rst=0 | wr_en=1 | rd_en=1 | din=78 | exp_dout=b5 | dout=b5 | empty=0 | full=0
+# [995000] rst=0 | wr_en=0 | rd_en=1 | din=34 | exp_dout=32 | dout=32 | empty=0 | full=0
+# 
+# ======== SCOREBOARD REPORT ========
+# 
+# Passed Transaction: 100
+# 
+# Failed Transaction: 0
+# 
+# Total Transaction: 100
+# 
+# Test Passed
+# 
+# ======== END ========
+# ======== Test Completed ========
+# ** Note: $finish    : ./testbench/testbench.sv(48)
+#    Time: 995 ns  Iteration: 5  Instance: /testbench
+# 1
+# Break at ./testbench/testbench.sv line 48
+# End time: 20:30:52 on Dec 28,2026, Elapsed time: 0:00:19
+# Errors: 0, Warnings: 0
